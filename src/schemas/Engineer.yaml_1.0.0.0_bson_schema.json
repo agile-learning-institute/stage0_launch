@@ -1,0 +1,1 @@
+{"additionalProperties":false,"bsonType":"object","properties":{"name":{"bsonType":"string","pattern":"^[^\\t\\n]{0,255}$"},"role":{"bsonType":"string","enum":["API engineer","SRE","architect","data engineer","design facilitator","sponsor user","test engineer","ui/ux engineer"]}},"required":["name"]}

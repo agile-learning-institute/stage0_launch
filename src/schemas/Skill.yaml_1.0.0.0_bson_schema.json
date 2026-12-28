@@ -1,0 +1,1 @@
+{"additionalProperties":false,"bsonType":"object","properties":{"description":{"bsonType":"string","maxLength":4096},"make":{"bsonType":"string","maxLength":4096},"name":{"bsonType":"string","pattern":"^[^\\s]{1,40}$"},"observe":{"bsonType":"string","maxLength":4096},"reflect":{"bsonType":"string","maxLength":4096}},"required":["name"]}
