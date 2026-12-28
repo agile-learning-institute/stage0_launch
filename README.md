@@ -2,6 +2,18 @@
 
 Flask web UI and API to **bootstrap** a new umbrella (from pasted specifications) and run **Launch** / **Clone** / **Build** / **Delete** on **selected** service domains. **Launch** and bootstrap retry **`publish-package`** once if it fails (transient network issues).
 
+## Proposed design center
+
+This branch is a design workspace. The Flask application described above remains the current runtime. The proposed split puts HTTP and Model Context Protocol (MCP) in `api/`, the visual design center in `spa/`, and portable agent instructions in `skills/`. Only skill drafts and design documents are added here. The [branch schemas](src/schemas/) describe records, not running endpoints.
+
+1. Start with [Try Stage Zero and local setup](skills/setup/SKILL.md) for the proposed first visit.
+2. Follow [one project from first question through acceptance](docs/design-center.md) for architecture, persistence and schema gaps.
+3. Use [Plan an interview](skills/plan-interview/SKILL.md) and [Conduct an interview](skills/conduct-interview/SKILL.md) with the [Mentor Hub pilot](docs/pilot.md).
+
+For the existing application, follow the quick start below. The [original architect instructions](Stage0_Architect.md) describe the conversation style. Their older schema filenames predate this branch.
+
+**Branch compatibility warning.** The Flask validator still loads the previous schema filenames. Specification validation fails on this branch until the loader and contracts are reconciled.
+
 ## Quick start
 
 Use this [CustomGPT](https://chatgpt.com/g/g-69a8f1731e448191a023fb6740ff46fd-stage0-architect) to help you describe your idea using launch specifications, and then... 

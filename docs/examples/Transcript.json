@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-15T14:00:00Z",
+  "participants": ["Facilitator", "P1"],
+  "conversation": [
+    {"who":"P1","time":"2026-12-15T14:00:10Z","prompt":"I want to compare two cards."},
+    {"who":"P1","time":"2026-12-15T14:01:10Z","prompt":"I expect to be back at the card I opened."},
+    {"who":"P1","time":"2026-12-15T14:02:10Z","prompt":"I am at the top. I have to scroll down again."}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "discovery-review",
+  "started": "2026-12-15T14:00:00Z",
+  "stage": "active",
+  "transcripts": ["2026-12-15T14:00:00Z"],
+  "exercises": [
+    {
+      "name": "Compare cards",
+      "skill": "journey",
+      "observations": [
+        {"participant":["P1"],"observation":"Participant reported scrolling again after returning.","summary":"Reproduction pending."}
+      ],
+      "actions": [{"action":"Reproduce on a recorded build.","assigned_to":"Facilitator"}]
+    },
+    {"name":"Review possible changes","skill":"prioritization"}
+  ]
+}
