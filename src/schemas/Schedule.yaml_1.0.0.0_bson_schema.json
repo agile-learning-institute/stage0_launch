@@ -1,1 +1,0 @@
-{"additionalProperties":false,"bsonType":"object","properties":{"description":{"bsonType":"string","pattern":"^[^\\t\\n]{0,255}$"},"name":{"bsonType":"string","pattern":"^[^\\s]{1,40}$"},"participants":{"bsonType":"array","items":{"bsonType":"string","pattern":"^[^\\t\\n]{0,255}$"}},"start":{"bsonType":"date"}},"required":["name","start","participants"]}
